@@ -191,6 +191,9 @@ On Figure 1, `gpt-5.4` derives 82.8% as 1 - 17.2% (the annotated intercept of a 
 
 ## Limitations
 
+- **It is made for data plots.** The parts that matter most (tracing numbers, exact markers) need a plot
+  with axes, such as a line chart, a cumulative distribution, or a bar chart. It has not been evaluated on
+  diagrams or other schematic figures, and it does not read tables.
 - **Verdicts are LLM output, not verified results.** The model misreads plots. In one test run it attached
   the coordinates of one labeled point to a different label and still answered `supported` with high
   confidence. Use the verdicts to decide where to look, then look.
