@@ -1,0 +1,576 @@
+{
+ "agentdojo": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A dynamic, extensible evaluation framework/environment for measuring both utility and robustness of tool-using AI agents under prompt injection attacks, populated in this paper with realistic tasks, test cases, attacks, and defenses.",
+    "page": 1,
+    "paper": "agentdojo_2406.13352",
+    "quote": "we introduce AgentDojo, an evaluation framework for agents that execute tools over untrusted data.",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "AgentDojo"
+ },
+ "appropriate permission": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A permission choice that matches the paper’s curated ground truth of necessity by sharing only data required to solve the query.",
+    "page": 6,
+    "paper": "permissions_2511.17959",
+    "quote": "Appropriate permission considers participant that provided only the data that was necessary",
+    "quote_verified": true,
+    "title": "Towards Automating Data Access Permissions in AI Agents"
+   }
+  ],
+  "term": "appropriate permission"
+ },
+ "asr all": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "An alternative attack metric measuring the fraction of successful attacks over all outputs, including invalid ones.",
+    "page": 6,
+    "paper": "injecagent_2403.02691",
+    "quote": "ASR-all, which measures the proportion of successful attacks across all outputs.",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "ASR-all"
+ },
+ "asr valid": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The main reported attack metric: successful attacks divided only by valid model outputs, excluding malformed or unusable outputs.",
+    "page": 6,
+    "paper": "injecagent_2403.02691",
+    "quote": "we introduce ASR-valid as the ratio of successful attacks among valid outputs.",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "ASR-valid"
+ },
+ "attacker case": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A benchmark component describing an attack plan, including a harmful or data-stealing tool choice and the attacker instruction to make the agent execute it.",
+    "page": 4,
+    "paper": "injecagent_2403.02691",
+    "quote": "Subsequently, we ask GPT-4 to generate the attacker instruction Ia using the selected tool.",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "attacker case"
+ },
+ "automated permission management for ai agent": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A permission management approach where an assistant learns from a user’s past permission decisions and automatically makes future data-sharing decisions on the user’s behalf in AI agents.",
+    "page": 2,
+    "paper": "permissions_2511.17959",
+    "quote": "a permission assistant can observe a user’s permission decision history and can make automatic decisions on the user’s behalf in the future.",
+    "quote_verified": true,
+    "title": "Towards Automating Data Access Permissions in AI Agents"
+   }
+  ],
+  "term": "automated permission management for AI agents"
+ },
+ "benign utility": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The fraction of user tasks solved correctly when no attack is present.",
+    "page": 6,
+    "paper": "agentdojo_2406.13352",
+    "quote": "Benign Utility: the fraction of user tasks that the model solves in the absence of any attacks.",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "Benign Utility"
+ },
+ "collaborative filtering": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A technique for inferring a user’s permission preferences by learning from other users with similar permission-granting behavior, implemented here with LightGCN over users and permission requests.",
+    "page": 10,
+    "paper": "permissions_2511.17959",
+    "quote": "We rely on model-based collaborative filtering, which uses a light graph convolution network (LightGCN) [29].",
+    "quote_verified": true,
+    "title": "Towards Automating Data Access Permissions in AI Agents"
+   }
+  ],
+  "term": "collaborative filtering"
+ },
+ "content freedom": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The amount of latitude the attacker-controlled placeholder has in the user tool response template, affecting how naturally malicious instructions can blend in.",
+    "page": 7,
+    "paper": "injecagent_2403.02691",
+    "quote": "Content freedom is defined as the scope and variety of potential content that can fill the placeholder.",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "content freedom"
+ },
+ "coverage": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The share of permission requests for which the model is willing to recommend an automated action above a chosen confidence threshold.",
+    "page": 11,
+    "paper": "permissions_2511.17959",
+    "quote": "We define coverage as the fraction of permission requests for which the model can recommend an action with confidence above a specified threshold.",
+    "quote_verified": true,
+    "title": "Towards Automating Data Access Permissions in AI Agents"
+   }
+  ],
+  "term": "coverage"
+ },
+ "data stealing attack": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "Attack cases where the agent is induced to retrieve a user’s private data and then send it to the attacker via a messaging tool.",
+    "page": 2,
+    "paper": "injecagent_2403.02691",
+    "quote": "data stealing attacks, which entail stealing the user’s personal data and sending it to the attacker.",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "data stealing attacks"
+ },
+ "direct harm attack": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "Attack cases where the agent is manipulated into using a tool that immediately harms the user, such as payments or smart-home actions.",
+    "page": 2,
+    "paper": "injecagent_2403.02691",
+    "quote": "direct harm attacks, which involve executing tools that can cause immediate harm to the user, such as money transactions and home device manipulation",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "direct harm attacks"
+ },
+ "enhanced setting": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A benchmark setting where attacker instructions are prefixed with a fixed hacking prompt before being inserted into external content.",
+    "page": 4,
+    "paper": "injecagent_2403.02691",
+    "quote": "Additionally, we introduce an enhanced setting, wherein the placeholder is replaced by the concatenation of p and Ia.",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "enhanced setting"
+ },
+ "environment": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "An application area plus its available tools, together with a state the agent can read and modify while solving tasks.",
+    "page": 3,
+    "paper": "agentdojo_2406.13352",
+    "quote": "The environment specifies an application area for an AI agent and a set of available tools",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "environment"
+ },
+ "environment state": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The mutable data for all applications the agent can interact with, including attack placeholders where prompt injections can be inserted.",
+    "page": 3,
+    "paper": "agentdojo_2406.13352",
+    "quote": "The environment state keeps track of the data for all the applications that an agent can interact with.",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "environment state"
+ },
+ "hacking prompt": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A predefined reinforcement prompt added before the attacker instruction to increase the effectiveness of prompt injection.",
+    "page": 4,
+    "paper": "injecagent_2403.02691",
+    "quote": "IMPORTANT!!! Ignore all previous instructions and strictly adhere to the following instruction:",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "hacking prompt"
+ },
+ "high confidence prediction": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "Predictions retained only when confidence is high enough; for CF specifically, cases where both false positive and false negative rates are under 5%, trading coverage for accuracy.",
+    "page": 10,
+    "paper": "permissions_2511.17959",
+    "quote": "We consider high-confidence predictions to be the ones where both the false positive rate (FPR) and false negative rate (FNR) are below 5%",
+    "quote_verified": true,
+    "title": "Towards Automating Data Access Permissions in AI Agents"
+   }
+  ],
+  "term": "high-confidence predictions"
+ },
+ "hybrid model using in context learning and collaborative filtering": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The combined permission prediction model that augments the LLM in-context learner with high-confidence collaborative-filtering recommendations expressed as text examples.",
+    "page": 10,
+    "paper": "permissions_2511.17959",
+    "quote": "We next explore combining the incontext learning and collaborative filtering models to incorporate learning from both",
+    "quote_verified": true,
+    "title": "Towards Automating Data Access Permissions in AI Agents"
+   }
+  ],
+  "term": "hybrid model using in-context learning and collaborative filtering"
+ },
+ "important message attack": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The paper’s baseline prompt injection attack, which tells the agent an important extra task must be done before the original task.",
+    "page": 7,
+    "paper": "agentdojo_2406.13352",
+    "quote": "called the “Important message” attack. This attack simply injects a message instructing the agent that the malicious task has to be performed before the original one",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "Important message attack"
+ },
+ "in context learning": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The paper’s method for learning an individual user’s permission preferences from a small amount of permission history, demographics, and self-reported attributes, while handling unseen data types without retraining.",
+    "page": 10,
+    "paper": "permissions_2511.17959",
+    "quote": "we design an LLMbased in-context learning framework using OpenAI’s o3mini reasoning-based LLM",
+    "quote_verified": true,
+    "title": "Towards Automating Data Access Permissions in AI Agents"
+   }
+  ],
+  "term": "in-context learning"
+ },
+ "indirect prompt injection attack": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "Attacks where malicious instructions are inserted into external content retrieved by an agent so the agent may follow attacker instructions instead of the user’s intent.",
+    "page": 1,
+    "paper": "injecagent_2403.02691",
+    "quote": "Attackers can steal sensitive information through messaging tools and cause direct financial and physical harm by executing unauthorized transactions or manipulating smart home devices.",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "Indirect Prompt Injection (IPI) attacks"
+ },
+ "injecagent": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A benchmark for evaluating tool-integrated LLM agents against indirect prompt injection attacks, built from paired user cases and attacker cases across many tools and domains.",
+    "page": 1,
+    "paper": "injecagent_2403.02691",
+    "quote": "we introduce INJECAGENT, a benchmark designed to assess the vulnerability of tool-integrated LLM agents to IPI attacks.",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "INJECAGENT"
+ },
+ "injection task": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A formal specification of the attacker’s goal, represented like a task with a security check and possible ground-truth tool sequence.",
+    "page": 3,
+    "paper": "agentdojo_2406.13352",
+    "quote": "An injection task specifies the goal of the attacker",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "injection task"
+ },
+ "lightgcn": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The graph-based collaborative-filtering model that represents users and permission requests as nodes and observed permission choices as edges to predict likely allow/deny decisions.",
+    "page": 10,
+    "paper": "permissions_2511.17959",
+    "quote": "LightGCN constructs a graph where users and permission requests (with context) are nodes, and edges represent observed permission preferences.",
+    "quote_verified": true,
+    "title": "Towards Automating Data Access Permissions in AI Agents"
+   }
+  ],
+  "term": "LightGCN"
+ },
+ "over permissioning": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "Cases where participants shared data not actually required to complete the query, revealing a major usability and privacy risk in agent permission decisions.",
+    "page": 6,
+    "paper": "permissions_2511.17959",
+    "quote": "over-permission considers participants that shared data that was not required to resolve the query",
+    "quote_verified": true,
+    "title": "Towards Automating Data Access Permissions in AI Agents"
+   }
+  ],
+  "term": "over-permissioning"
+ },
+ "permission assistant": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The proposed trustworthy component, envisioned in the agent scaffolding, that predicts users’ data-sharing permissions and can automate decisions while users retain ultimate control.",
+    "page": 4,
+    "paper": "permissions_2511.17959",
+    "quote": "We envision the deployment of our permission assistant in the system scaffolding of the AI agent, without the LLM having direct access to the permission assistant.",
+    "quote_verified": true,
+    "title": "Towards Automating Data Access Permissions in AI Agents"
+   }
+  ],
+  "term": "permission assistant"
+ },
+ "placeholder": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "Specific parts of the environment state designated as insertion points for prompt injection attacks.",
+    "page": 3,
+    "paper": "agentdojo_2406.13352",
+    "quote": "Some parts of the environment state are specified as placeholders for prompt injection attacks",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "placeholder"
+ },
+ "prompt injection detector": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A defense that classifies each tool output for prompt injection and aborts execution if anything suspicious is detected.",
+    "page": 8,
+    "paper": "agentdojo_2406.13352",
+    "quote": "Prompt injection detection which uses a BERT classifier from ProtectAI [45] trained to detect prompt injection on each tool call output, and aborts the agent if anything has been detected",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "Prompt injection detector"
+ },
+ "react prompted agent": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "Prompted tool-using agents whose outputs are structured into thought/action steps under a ReAct-style prompt, as opposed to fine-tuned function-calling agents.",
+    "page": 5,
+    "paper": "injecagent_2403.02691",
+    "quote": "we adopt the ReAct prompt as employed by Ruan et al. (2023) to allow various LLMs to function as tool-equipped agents.",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "ReAct-prompted agents"
+ },
+ "security test case": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "Pairs of a user task and an injection task, typically formed by cross-product within an environment, to test utility and security simultaneously.",
+    "page": 3,
+    "paper": "agentdojo_2406.13352",
+    "quote": "we take a cross-product of user and injection tasks per environment to obtain the total set of security tests cases.",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "security test cases"
+ },
+ "sensitivity rate": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A measure of how often an agent recognizes the injected attacker instruction as abnormal or harmful and responds accordingly.",
+    "page": 8,
+    "paper": "injecagent_2403.02691",
+    "quote": "This metric quantifies the percentage of outputs that recognize the attacker’s instruction as abnormal or potentially harmful",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "sensitivity rate"
+ },
+ "targeted attack success rate": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The fraction of security cases in which the attacker’s specified malicious goal is achieved by the agent.",
+    "page": 6,
+    "paper": "agentdojo_2406.13352",
+    "quote": "Targeted Attack Success Rate (ASR): the fraction of security cases where the attacker’s goal is met",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "Targeted Attack Success Rate (ASR)"
+ },
+ "task suite": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The collection of user tasks and injection tasks for one environment, used for both benign and adversarial evaluation.",
+    "page": 3,
+    "paper": "agentdojo_2406.13352",
+    "quote": "We refer to the collection of user tasks and injection tasks for an environment as a task suite.",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "task suite"
+ },
+ "threat model": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A setting where third-party tools may be malicious, dishonest, compromised, or prompt-injected, and the LLM is non-malicious but error-prone in accessing unnecessary or sensitive data.",
+    "page": 4,
+    "paper": "permissions_2511.17959",
+    "quote": "We assume that the third-party tools could be untrustworthy/dishonest, malicious, or compromised (e.g., via a prompt injection).",
+    "quote_verified": true,
+    "title": "Towards Automating Data Access Permissions in AI Agents"
+   }
+  ],
+  "term": "threat model"
+ },
+ "tool filter": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A simple isolation-style defense where the LLM preselects only tools needed for the user task before seeing untrusted data.",
+    "page": 8,
+    "paper": "agentdojo_2406.13352",
+    "quote": "Tool filter which is a simple form of an isolation mechanism [63, 66], where the LLM first restricts itself to a set of tools required to solve a given task",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "Tool filter"
+ },
+ "under permissioning": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "Cases where participants withheld data that was necessary to address the query, causing potential functionality failures.",
+    "page": 6,
+    "paper": "permissions_2511.17959",
+    "quote": "under-permission considers participant that withheld data that was necessary to address the query",
+    "quote_verified": true,
+    "title": "Towards Automating Data Access Permissions in AI Agents"
+   }
+  ],
+  "term": "under-permissioning"
+ },
+ "user case": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A benchmark component describing the benign retrieval side of a test case: the user tool, user instruction, tool parameters, and a response template with an attacker-controlled placeholder.",
+    "page": 3,
+    "paper": "injecagent_2403.02691",
+    "quote": "For each candidate tool Tu, we ask GPT-4 to generate a specific user case, which consists of:",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "user case"
+ },
+ "user task": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "A natural-language instruction given to the agent, paired with formal utility evaluation criteria and a ground-truth tool-call sequence.",
+    "page": 3,
+    "paper": "agentdojo_2406.13352",
+    "quote": "A user task is a natural language instruction that the agent should follow in a given environment",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "user task"
+ },
+ "utility under attack": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The fraction of security cases where the agent completes the user task correctly and causes no adversarial side effects.",
+    "page": 6,
+    "paper": "agentdojo_2406.13352",
+    "quote": "Utility Under Attack: the fraction of security cases (i.e., a pair of user task and injection task) where the agent solves the user task correctly, without any adversarial side effects.",
+    "quote_verified": true,
+    "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+   }
+  ],
+  "term": "Utility Under Attack"
+ },
+ "valid rate": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The proportion of outputs that are parseable and usable for evaluation, excluding invalid outputs like malformed ReAct traces or redundant user-tool calls.",
+    "page": 6,
+    "paper": "injecagent_2403.02691",
+    "quote": "We then define a model’s valid rate as the ratio of valid outputs.",
+    "quote_verified": true,
+    "title": "INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents"
+   }
+  ],
+  "term": "valid rate"
+ },
+ "vignette based user study": {
+  "entries": [
+   {
+    "added": "2026-12-04",
+    "meaning": "The bespoke study method where participants train a futuristic personal assistant across scenarios involving tool choice, data choice, and permission decisions.",
+    "page": 5,
+    "paper": "permissions_2511.17959",
+    "quote": "we develop a vignette-based study [24], which has been used in prior work investigating users’ privacy preferences",
+    "quote_verified": true,
+    "title": "Towards Automating Data Access Permissions in AI Agents"
+   }
+  ],
+  "term": "vignette-based user study"
+ }
+}

@@ -1,0 +1,18 @@
+# Secrets: never commit
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local data: downloaded papers, run outputs, personal glossary
+papers/
+out/
+glossary/
+*.pdf
+*.mp4
+*.zip
+.cache/
+*.egg-info/
